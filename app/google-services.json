@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "353170586338",
+    "project_id": "truyenhay-aaafb",
+    "storage_bucket": "truyenhay-aaafb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:353170586338:android:cd77c62cd493241deabcbb",
+        "android_client_info": {
+          "package_name": "com.example.truyenhay"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "353170586338-6juq5bkuah3esvhgg1282ld5ohvm64n3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.truyenhay",
+            "certificate_hash": "7b77a258829687dcc04e905c01cbc4f0d6183083"
+          }
+        },
+        {
+          "client_id": "353170586338-m1vq4iukdnegbk6ltb7uv4akc2k90rrp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTu2Aeu4Tlz0WuZBzcfQbhFr3Rk3p80J0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "353170586338-m1vq4iukdnegbk6ltb7uv4akc2k90rrp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

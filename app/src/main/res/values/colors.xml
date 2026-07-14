@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Base Colors -->
+    <color name="primary">#0a4357</color>
+    <color name="primary_dark">#083645</color>
+    <color name="primary_container">#2a5b6f</color>
+    <color name="on_primary">#ffffff</color>
+    <color name="secondary">#735c00</color>
+    <color name="secondary_container">#fed65b</color>
+    <color name="on_secondary">#ffffff</color>
+    <color name="accent">#FFD54F</color>
+    <color name="error">#ba1a1a</color>
+
+    <!-- Semantic Colors - Light -->
+    <color name="screen_background">#faf9f6</color>
+    <color name="card_background">#ffffff</color>
+    <color name="card_background_secondary">#f5f5f5</color>
+    <color name="text_primary">#1a1c1a</color>
+    <color name="text_secondary">#41484c</color>
+    <color name="text_muted">#757575</color>
+    <color name="border_color">#c0c7cc</color>
+    <color name="search_background">#ffffff</color>
+    <color name="bottom_nav_background">#ffffff</color>
+    <color name="bottom_nav_selected">#0a4357</color>
+    <color name="bottom_nav_unselected">#757575</color>
+    <color name="toolbar_background">#0a4357</color>
+    <color name="chip_background">#e0e0e0</color>
+    <color name="chip_selected_background">#0a4357</color>
+
+    <!-- Original for compatibility during migration -->
+    <color name="background">#faf9f6</color>
+    <color name="surface">#faf9f6</color>
+    <color name="on_surface">#1a1c1a</color>
+    <color name="on_surface_variant">#41484c</color>
+    <color name="outline_variant">#c0c7cc</color>
+
+    <!-- Reader Themes (Independent) -->
+    <color name="reader_sepia_bg">#F4ECD8</color>
+    <color name="reader_sepia_text">#5B4636</color>
+    <color name="reader_dark_bg">#121212</color>
+    <color name="reader_dark_text">#E0E0E0</color>
+</resources>

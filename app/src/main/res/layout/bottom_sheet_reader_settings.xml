@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Auto Scroll -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/reader_auto_scroll"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_auto_scroll"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/reader_scroll_speed"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="#F5F5F5"
+                android:backgroundTint="#F5F5F5"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:paddingHorizontal="8dp">
+
+                <ImageButton
+                    android:id="@+id/btn_speed_decrease"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:src="@drawable/ic_remove"
+                    app:tint="@color/black" />
+
+                <TextView
+                    android:id="@+id/tv_scroll_speed"
+                    android:layout_width="40dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="10"
+                    android:textColor="@color/black"
+                    android:textSize="16sp" />
+
+                <ImageButton
+                    android:id="@+id/btn_speed_increase"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:src="@drawable/ic_add"
+                    app:tint="@color/black" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Themes -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <FrameLayout
+                android:id="@+id/theme_light"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginHorizontal="4dp">
+                <View android:layout_width="40dp" android:layout_height="40dp" android:layout_gravity="center" android:background="@drawable/bg_theme_circle" android:backgroundTint="#FAF9F6"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="T" android:textColor="#1A1C1A"/>
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/theme_gray"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginHorizontal="4dp">
+                <View android:layout_width="40dp" android:layout_height="40dp" android:layout_gravity="center" android:background="@drawable/bg_theme_circle" android:backgroundTint="#E0E0E0"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="T" android:textColor="#212121"/>
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/theme_sepia"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginHorizontal="4dp">
+                <View android:layout_width="40dp" android:layout_height="40dp" android:layout_gravity="center" android:background="@drawable/bg_theme_circle" android:backgroundTint="#F4ECD8"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="T" android:textColor="#5B4636"/>
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/theme_cream"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginHorizontal="4dp">
+                <View android:layout_width="40dp" android:layout_height="40dp" android:layout_gravity="center" android:background="@drawable/bg_theme_circle" android:backgroundTint="#FFF9E1"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="T" android:textColor="#424242"/>
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/theme_green"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginHorizontal="4dp">
+                <View android:layout_width="40dp" android:layout_height="40dp" android:layout_gravity="center" android:background="@drawable/bg_theme_circle" android:backgroundTint="#E8F5E9"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="T" android:textColor="#1B5E20"/>
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/theme_dark"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginHorizontal="4dp">
+                <View android:layout_width="40dp" android:layout_height="40dp" android:layout_gravity="center" android:background="@drawable/bg_theme_circle" android:backgroundTint="#121212"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="T" android:textColor="#E0E0E0"/>
+            </FrameLayout>
+        </LinearLayout>
+
+        <!-- Line Spacing -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:text="@string/reader_line_spacing"
+            android:textColor="@color/black"
+            android:textSize="16sp" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:scrollbars="none">
+            <LinearLayout
+                android:id="@+id/layout_spacing_options"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <!-- Spacing buttons will be handled in code or as fixed views -->
+                <TextView android:id="@+id/spacing_1" android:layout_width="48dp" android:layout_height="40dp" android:layout_marginEnd="8dp" android:background="@drawable/bg_reader_option_unselected" android:gravity="center" android:text="1" />
+                <TextView android:id="@+id/spacing_2" android:layout_width="48dp" android:layout_height="40dp" android:layout_marginEnd="8dp" android:background="@drawable/bg_reader_option_unselected" android:gravity="center" android:text="2" />
+                <TextView android:id="@+id/spacing_3" android:layout_width="48dp" android:layout_height="40dp" android:layout_marginEnd="8dp" android:background="@drawable/bg_reader_option_unselected" android:gravity="center" android:text="3" />
+                <TextView android:id="@+id/spacing_4" android:layout_width="48dp" android:layout_height="40dp" android:layout_marginEnd="8dp" android:background="@drawable/bg_reader_option_unselected" android:gravity="center" android:text="4" />
+                <TextView android:id="@+id/spacing_5" android:layout_width="48dp" android:layout_height="40dp" android:layout_marginEnd="8dp" android:background="@drawable/bg_reader_option_unselected" android:gravity="center" android:text="5" />
+                <TextView android:id="@+id/spacing_6" android:layout_width="48dp" android:layout_height="40dp" android:layout_marginEnd="8dp" android:background="@drawable/bg_reader_option_unselected" android:gravity="center" android:text="6" />
+                <TextView android:id="@+id/spacing_7" android:layout_width="48dp" android:layout_height="40dp" android:layout_marginEnd="8dp" android:background="@drawable/bg_reader_option_unselected" android:gravity="center" android:text="7" />
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <!-- Margin -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:text="@string/reader_margin"
+            android:textColor="@color/black"
+            android:textSize="16sp" />
+
+        <LinearLayout
+            android:id="@+id/layout_margin_options"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:orientation="horizontal">
+            <TextView android:id="@+id/margin_1" android:layout_width="48dp" android:layout_height="40dp" android:layout_marginEnd="8dp" android:background="@drawable/bg_reader_option_unselected" android:gravity="center" android:text="1" />
+            <TextView android:id="@+id/margin_2" android:layout_width="48dp" android:layout_height="40dp" android:layout_marginEnd="8dp" android:background="@drawable/bg_reader_option_unselected" android:gravity="center" android:text="2" />
+            <TextView android:id="@+id/margin_3" android:layout_width="48dp" android:layout_height="40dp" android:layout_marginEnd="8dp" android:background="@drawable/bg_reader_option_unselected" android:gravity="center" android:text="3" />
+            <TextView android:id="@+id/margin_4" android:layout_width="48dp" android:layout_height="40dp" android:layout_marginEnd="8dp" android:background="@drawable/bg_reader_option_unselected" android:gravity="center" android:text="4" />
+        </LinearLayout>
+
+        <!-- Alignment and Font Size -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btn_align_left"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_reader_option_unselected"
+                android:src="@drawable/ic_format_align_left"
+                app:tint="@color/black" />
+
+            <ImageButton
+                android:id="@+id/btn_align_justify"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_reader_option_unselected"
+                android:src="@drawable/ic_format_align_justify"
+                app:tint="@color/black" />
+
+            <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="#F5F5F5"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:paddingHorizontal="8dp">
+
+                <Button
+                    android:id="@+id/btn_font_decrease"
+                    style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="A-"
+                    android:textColor="@color/black" />
+
+                <TextView
+                    android:id="@+id/tv_font_size"
+                    android:layout_width="40dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="18"
+                    android:textColor="@color/black"
+                    android:textSize="16sp" />
+
+                <Button
+                    android:id="@+id/btn_font_increase"
+                    style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="A+"
+                    android:textColor="@color/black" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Font Family -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn_font_default"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="4dp"
+                    android:padding="8dp"
+                    android:text="Default"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btn_font_serif"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="4dp"
+                    android:padding="8dp"
+                    android:text="Serif"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btn_font_cursive"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="4dp"
+                    android:padding="8dp"
+                    android:text="Cursive"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btn_font_mono"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="4dp"
+                    android:padding="8dp"
+                    android:text="Mono"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btn_font_roboto"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="4dp"
+                    android:padding="8dp"
+                    android:text="Roboto"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btn_font_merriweather"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="4dp"
+                    android:padding="8dp"
+                    android:text="Merriweather"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btn_font_playfair"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="4dp"
+                    android:padding="8dp"
+                    android:text="Playfair"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btn_font_lato"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="4dp"
+                    android:padding="8dp"
+                    android:text="Lato"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btn_font_oswald"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="4dp"
+                    android:padding="8dp"
+                    android:text="Oswald"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btn_font_montserrat"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="4dp"
+                    android:padding="8dp"
+                    android:text="Montserrat"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btn_font_pt_serif"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="4dp"
+                    android:padding="8dp"
+                    android:text="PT Serif"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btn_font_source_sans"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="4dp"
+                    android:padding="8dp"
+                    android:text="Source Sans"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btn_font_times"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="4dp"
+                    android:padding="8dp"
+                    android:text="Times"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btn_font_raleway"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="4dp"
+                    android:padding="8dp"
+                    android:text="Raleway"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btn_font_open_sans"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="8dp"
+                    android:text="Open Sans"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </HorizontalScrollView>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

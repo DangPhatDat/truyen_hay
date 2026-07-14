@@ -1,0 +1,225 @@
+<resources>
+    <string name="app_name">Aura Books</string>
+    <string name="title_home">Trang chủ</string>
+    <string name="title_discover">Khám phá</string>
+    <string name="title_library">Thư viện</string>
+    <string name="title_bookshelf">Tủ sách</string>
+    <string name="title_profile">Hồ sơ</string>
+    <string name="title_search">Tìm kiếm</string>
+    <string name="title_import">Nhập tệp</string>
+    <string name="title_vip">Nâng cấp VIP</string>
+    <string name="title_history">Lịch sử đọc</string>
+    <string name="title_settings">Cài đặt</string>
+
+    <!-- General Labels -->
+    <string name="label_email">Email</string>
+    <string name="label_password">Mật khẩu</string>
+    <string name="label_confirm_password">Xác nhận mật khẩu</string>
+    <string name="label_display_name">Tên hiển thị</string>
+    <string name="label_bio">Tiểu sử</string>
+    <string name="label_full_name">Họ và tên</string>
+
+    <!-- Actions -->
+    <string name="action_save">Lưu thay đổi</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_delete">Xóa</string>
+    <string name="action_retry">Thử lại</string>
+    <string name="action_edit">Chỉnh sửa</string>
+    <string name="action_logout">Đăng xuất</string>
+    <string name="action_login">Đăng nhập</string>
+    <string name="action_register">Đăng ký</string>
+    <string name="action_view_all">Xem tất cả</string>
+    <string name="action_back">Quay lại</string>
+    <string name="action_ok">Đã hiểu</string>
+    <string name="action_later">Để sau</string>
+    <string name="action_confirm">Đồng ý</string>
+    <string name="action_download">Tải về</string>
+
+    <!-- States -->
+    <string name="state_loading">Đang tải...</string>
+    <string name="state_empty">Chưa có dữ liệu</string>
+    <string name="state_error">Lỗi</string>
+    <string name="banner_offline">Bạn đang ở chế độ ngoại tuyến</string>
+
+    <!-- Auth -->
+    <string name="auth_welcome">Chào mừng quay lại</string>
+    <string name="auth_sign_in_continue">Đăng nhập để tiếp tục đọc</string>
+    <string name="auth_forgot_password">Quên mật khẩu?</string>
+    <string name="auth_no_account">Chưa có tài khoản? Đăng ký</string>
+    <string name="auth_already_have_account">Đã có tài khoản? Đăng nhập</string>
+    <string name="auth_or">HOẶC</string>
+    <string name="auth_google_login">Tiếp tục với Google</string>
+    <string name="auth_create_account">Tạo tài khoản</string>
+    <string name="auth_error_invalid_email">Email không hợp lệ</string>
+    <string name="auth_error_password_length">Mật khẩu phải có ít nhất 6 ký tự</string>
+    <string name="auth_error_password_mismatch">Mật khẩu xác nhận không khớp</string>
+    <string name="auth_error_login_failed">Đăng nhập thất bại</string>
+    <string name="auth_error_register_failed">Đăng ký thất bại</string>
+    <string name="auth_email_verification_title">Xác minh Email</string>
+    <string name="auth_email_verification_msg">Tài khoản của bạn chưa được xác minh. Vui lòng kiểm tra email của bạn.</string>
+    <string name="auth_email_verification_resend">Gửi lại email xác minh</string>
+    <string name="auth_email_verification_done">Tôi đã xác minh</string>
+    <string name="auth_forgot_password_title">Quên mật khẩu</string>
+    <string name="auth_forgot_password_msg">Gửi link đặt lại mật khẩu đến %1$s?</string>
+    <string name="auth_password_reset_sent">Đã gửi email đặt lại mật khẩu</string>
+
+    <!-- Home / Discover / Search -->
+    <string name="home_continue_reading">Tiếp tục đọc</string>
+    <string name="home_featured">Tác phẩm nổi bật</string>
+    <string name="home_popular_genres">Thể loại phổ biến</string>
+    <string name="home_recently_updated">Sách mới cập nhật</string>
+    <string name="home_view_all">Xem tất cả</string>
+    <string name="home_vietnamese_works">Tác phẩm tiếng Việt</string>
+    <string name="home_top_trending">Top thịnh hành</string>
+    <string name="home_full_chart">Xếp hạng đầy đủ</string>
+    <string name="search_hint">Tìm kiếm sách...</string>
+    <string name="search_popular_keywords">Từ khóa phổ biến</string>
+    <string name="search_featured_categories">Thể loại nổi bật</string>
+    <string name="search_discovery">Khám phá</string>
+    <string name="search_results">Kết quả tìm kiếm</string>
+    <string name="search_all">Tất cả</string>
+    <string name="search_no_results">Không tìm thấy kết quả</string>
+    <string name="search_try_another">Hãy thử từ khóa khác</string>
+
+    <!-- Book Detail -->
+    <string name="detail_status_completed">Đã hoàn thành</string>
+    <string name="detail_download_count">%1$s lượt tải</string>
+    <string name="detail_views">%1$s Lượt xem</string>
+    <string name="detail_start_reading">Bắt đầu đọc</string>
+    <string name="detail_download_offline">Tải offline</string>
+    <string name="detail_downloaded">Đã tải</string>
+    <string name="detail_summary">Tóm tắt nội dung</string>
+    <string name="detail_see_more">Xem thêm</string>
+    <string name="detail_see_less">Thu gọn</string>
+    <string name="detail_rating">Đánh giá</string>
+    <string name="detail_your_rating">Đánh giá của bạn</string>
+    <string name="detail_your_rating_limited">Đánh giá của bạn (Không thể xóa sau 7 ngày)</string>
+    <string name="detail_review_hint">Viết nhận xét (không bắt buộc)</string>
+    <string name="detail_submit_rating">Gửi đánh giá</string>
+    <string name="detail_reader_reviews">Nhận xét từ người đọc</string>
+    <string name="detail_no_reviews">Chưa có đánh giá nào</string>
+    <string name="detail_chapter_list">Danh sách chương</string>
+    <string name="detail_view_all_chapters">Xem tất cả chương</string>
+    <string name="detail_comments">Bình luận</string>
+    <string name="detail_comment_hint">Viết bình luận...</string>
+    <string name="detail_no_comments">Chưa có bình luận nào. Hãy là người đầu tiên!</string>
+    <string name="detail_vip_required_title">Tính năng VIP</string>
+    <string name="detail_vip_required_msg">Tải sách offline chỉ dành cho tài khoản VIP. Bạn có muốn nâng cấp ngay?</string>
+    <string name="detail_delete_comment_title">Xóa bình luận</string>
+    <string name="detail_delete_comment_msg">Bạn có chắc chắn muốn xóa bình luận này?</string>
+    <string name="detail_delete_rating_title">Xóa đánh giá</string>
+    <string name="detail_delete_rating_msg">Bạn có chắc chắn muốn xóa đánh giá này?</string>
+    <string name="detail_remove_download_title">Xóa bản tải</string>
+    <string name="detail_remove_download_msg">Bạn muốn xóa bản tải này như thế nào?</string>
+    <string name="detail_remove_local">Xóa khỏi thiết bị</string>
+    <string name="detail_remove_account">Xóa khỏi tài khoản</string>
+
+    <!-- Reader -->
+    <string name="reader_settings">Cài đặt đọc</string>
+    <string name="reader_font_size">Cỡ chữ</string>
+    <string name="reader_theme">Giao diện</string>
+    <string name="reader_line_spacing">Khoảng cách dòng</string>
+    <string name="reader_margin">Lề nội dung</string>
+    <string name="reader_auto_scroll">Tự động cuộn</string>
+    <string name="reader_scroll_speed">Tốc độ cuộn dọc</string>
+    <string name="reader_theme_light">Sáng</string>
+    <string name="reader_theme_sepia">Giấy cũ</string>
+    <string name="reader_theme_dark">Tối</string>
+    <string name="reader_theme_cream">Kem</string>
+    <string name="reader_theme_gray">Xám</string>
+    <string name="reader_theme_green">Xanh lá</string>
+    <string name="reader_spacing_normal">Vừa</string>
+    <string name="reader_spacing_wide">Rộng</string>
+    <string name="reader_spacing_very_wide">Rất rộng</string>
+
+    <!-- Bookshelf -->
+    <string name="tab_bookmarks">Đánh dấu</string>
+    <string name="tab_downloads">Tải xuống</string>
+    <string name="tab_my_files">Tệp của tôi</string>
+    <string name="bookshelf_syncing">Đang đồng bộ...</string>
+    <string name="bookshelf_offline_banner">Đang hiển thị dữ liệu đã lưu trên thiết bị</string>
+    <string name="bookshelf_empty_favorites">Chưa có sách nào trong thư viện</string>
+    <string name="bookshelf_empty_downloads">Chưa có sách tải offline</string>
+    <string name="bookshelf_empty_imported">Tệp đã nhập chỉ được lưu trên thiết bị hiện tại.</string>
+    <string name="bookshelf_cloud_only">Chưa tải trên thiết bị này</string>
+    <string name="bookshelf_download_now">Tải về thiết bị này</string>
+    <string name="bookshelf_download_confirm_title">Tải về thiết bị</string>
+    <string name="bookshelf_download_confirm_msg">Sách này đang ở trên đám mây. Bạn có muốn tải về thiết bị này để đọc không?</string>
+    <string name="bookshelf_need_internet_title">Cần có internet</string>
+    <string name="bookshelf_need_internet_msg">Cần internet để tải lại sách này. Vui lòng kết nối mạng.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Cài đặt</string>
+    <string name="settings_storage_section">Bộ nhớ và Dữ liệu</string>
+    <string name="settings_clear_history">Xóa lịch sử đọc</string>
+    <string name="settings_clear_history_desc">Xóa tất cả các sách bạn đã đọc gần đây</string>
+    <string name="settings_clear_downloads">Xóa toàn bộ sách đã tải</string>
+    <string name="settings_clear_cache">Xóa cache</string>
+    <string name="settings_clear_cache_desc">Giải phóng không gian bộ nhớ tạm</string>
+    <string name="settings_personalization_section">Cá nhân hóa</string>
+    <string name="settings_reset_reader">Đặt lại trình đọc</string>
+    <string name="settings_reset_reader_desc">Khôi phục font chữ và theme về mặc định</string>
+    <string name="settings_about_section">Về ứng dụng</string>
+    <string name="settings_data_sources">Nguồn dữ liệu</string>
+    <string name="settings_confirm_delete_title">Xác nhận xóa</string>
+    <string name="settings_confirm_delete_msg">Bạn có chắc chắn muốn thực hiện hành động này không?</string>
+    <string name="settings_action_delete">Xóa</string>
+    <string name="settings_action_cancel">Hủy</string>
+
+    <!-- VIP / Payment -->
+    <string name="vip_benefit_title">QUYỀN LỢI VIP</string>
+    <string name="vip_benefit_download">Tải sách không giới hạn lưu trữ offline</string>
+    <string name="vip_benefit_no_ads">Trải nghiệm đọc tinh khiết, không quảng cáo</string>
+    <string name="vip_upgrade_now">Nạp VIP ngay</string>
+    <string name="vip_active">VIP đang hoạt động</string>
+    <string name="vip_instructions_title">HƯỚNG DẪN THANH TOÁN</string>
+    <string name="vip_bank">Ngân hàng</string>
+    <string name="vip_account_number">Số tài khoản</string>
+    <string name="vip_account_holder">Chủ tài khoản</string>
+    <string name="vip_amount">Số tiền</string>
+    <string name="vip_transfer_content">Nội dung</string>
+    <string name="vip_pay_button">Thanh toán %1$s</string>
+    <string name="vip_marked_paid">Tôi đã thanh toán</string>
+    <string name="vip_payment_success">Nạp VIP thành công!</string>
+    <string name="vip_payment_rejected">Thanh toán bị từ chối.</string>
+    <string name="vip_payment_notice">Vui lòng chuyển khoản đúng số tiền và đúng nội dung. VIP sẽ được kích hoạt tự động sau khi hệ thống xác nhận thanh toán.</string>
+    <string name="vip_request_recorded">Yêu cầu đã được ghi nhận. Vui lòng chờ hệ thống xác nhận.</string>
+
+    <!-- Profile -->
+    <string name="profile_info">Thông tin cá nhân</string>
+    <string name="profile_change_password">Đổi mật khẩu</string>
+    <string name="profile_settings">Cài đặt</string>
+    <string name="profile_logout">Đăng xuất</string>
+    <string name="profile_bio_empty">Chưa có giới thiệu</string>
+    <string name="profile_name_new">Người dùng mới</string>
+    <string name="profile_expires">Hết hạn: %1$s</string>
+    <string name="profile_upgrade_vip">Nạp VIP ngay</string>
+    <string name="profile_vip_active">VIP đang hoạt động</string>
+    <string name="profile_account_google_title">Tài khoản Google</string>
+    <string name="profile_account_google_msg">Tài khoản này đăng nhập bằng Google. Bạn cần đổi mật khẩu trong tài khoản Google của mình.</string>
+
+    <!-- Import -->
+    <string name="import_desc">Chọn file TXT, HTML, EPUB hoặc PDF từ thiết bị để đọc trong Aura Books.</string>
+    <string name="import_select_file">Chọn file</string>
+    <string name="import_imported_files">Tệp đã nhập</string>
+    <string name="import_empty">Chưa có file nào được nhập</string>
+
+    <!-- Reader Activity -->
+    <string name="reader_offline_mode">Đang đọc bản offline</string>
+    <string name="reader_error_no_network">Không có mạng và sách chưa được tải offline</string>
+    <string name="reader_error_invalid_url">URL đọc không hợp lệ</string>
+    <string name="reader_error_invalid_page">Tiêu đề trang không hợp lệ</string>
+
+    <!-- Errors / Messages -->
+    <string name="error_no_internet">Không có kết nối mạng</string>
+    <string name="error_something_went_wrong">Đã xảy ra lỗi</string>
+    <string name="msg_notification_developing">Chức năng thông báo đang phát triển</string>
+    <string name="msg_feature_developing">Tính năng đang phát triển</string>
+    <string name="msg_please_login">Vui lòng đăng nhập</string>
+    <string name="msg_update_success">Cập nhật thành công</string>
+    <string name="msg_imported_success">Đã nhập: %1$s</string>
+    <string name="msg_no_pdf_found">Không tìm thấy tệp PDF</string>
+    <string name="msg_pdf_error">Lỗi đọc file PDF: %1$s</string>
+    <string name="msg_image_too_large">Ảnh quá lớn, vui lòng chọn ảnh khác</string>
+    <string name="msg_updating_avatar">Đang cập nhật ảnh đại diện...</string>
+</resources>
